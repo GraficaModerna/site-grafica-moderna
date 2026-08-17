@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="620" viewBox="0 0 1920 620">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fafafa"/><stop offset="1" stop-color="#dfe4e9"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffdf18"/><stop offset="1" stop-color="#f1b600"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#141824" flood-opacity=".22"/></filter>
+  </defs>
+  <rect width="1920" height="620" fill="url(#bg)"/>
+  <circle cx="1560" cy="80" r="310" fill="#ffffff" opacity=".42"/>
+  <circle cx="1510" cy="650" r="420" fill="#c9d0d9" opacity=".32"/>
+  <g transform="translate(1110 92) rotate(-7 280 190)" filter="url(#shadow)">
+    <rect x="0" y="42" width="505" height="300" rx="22" fill="#fff"/>
+    <rect x="0" y="42" width="505" height="72" rx="22" fill="url(#card)"/>
+    <rect x="0" y="91" width="505" height="23" fill="url(#card)"/>
+    <rect x="43" y="148" width="180" height="18" rx="9" fill="#20232b"/>
+    <rect x="43" y="182" width="300" height="12" rx="6" fill="#8b909b"/>
+    <rect x="43" y="207" width="255" height="12" rx="6" fill="#b3b7bf"/>
+    <circle cx="428" cy="236" r="46" fill="#171d2f"/>
+    <path d="M405 245v-34h12l11 20 10-20h12v34h-11v-17l-8 15h-7l-8-15v17z" fill="#ef2b32"/>
+  </g>
+  <g transform="translate(1320 292) rotate(8 230 130)" filter="url(#shadow)">
+    <rect width="455" height="260" rx="22" fill="#171d2f"/>
+    <rect x="42" y="45" width="170" height="18" rx="9" fill="#fff"/>
+    <rect x="42" y="82" width="285" height="12" rx="6" fill="#969cab"/>
+    <rect x="42" y="108" width="235" height="12" rx="6" fill="#626a7e"/>
+    <rect x="42" y="184" width="92" height="12" rx="6" fill="#ffdf18"/>
+    <rect x="148" y="184" width="92" height="12" rx="6" fill="#d51f7f"/>
+    <rect x="254" y="184" width="92" height="12" rx="6" fill="#0d9fc8"/>
+    <rect x="360" y="184" width="52" height="12" rx="6" fill="#ef2b32"/>
+  </g>
+  <g transform="translate(1618 130) rotate(13)">
+    <rect width="118" height="310" rx="58" fill="#0d9fc8" filter="url(#shadow)"/>
+    <rect x="35" y="45" width="48" height="165" rx="23" fill="#171d2f" opacity=".85"/>
+    <text x="59" y="260" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="#fff" transform="rotate(-90 59 260)">PERSONALIZADO</text>
+  </g>
+</svg>

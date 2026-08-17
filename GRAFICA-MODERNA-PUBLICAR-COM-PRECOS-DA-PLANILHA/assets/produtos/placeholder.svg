@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f9fb"/><stop offset="1" stop-color="#dfe3e9"/></linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171d2f"/><stop offset="1" stop-color="#171d2f"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#171d2f" flood-opacity=".24"/></filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="1035" cy="80" r="250" fill="#171d2f" opacity=".10"/>
+  <circle cx="170" cy="860" r="280" fill="#171d2f" opacity=".08"/>
+  <g transform="translate(260 145)" filter="url(#shadow)">
+    <rect width="680" height="445" rx="38" fill="#fff"/>
+    <rect width="680" height="112" rx="38" fill="url(#a)"/>
+    <rect y="76" width="680" height="36" fill="url(#a)"/>
+    <text x="340" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="41" font-weight="900" fill="#fff">PLACEHOLDER</text>
+    <rect x="72" y="164" width="320" height="28" rx="14" fill="#171d2f"/>
+    <rect x="72" y="222" width="470" height="17" rx="8.5" fill="#9096a2"/>
+    <rect x="72" y="258" width="390" height="17" rx="8.5" fill="#c0c4cb"/>
+    <rect x="72" y="335" width="115" height="20" rx="10" fill="#ffdf18"/>
+    <rect x="208" y="335" width="115" height="20" rx="10" fill="#d51f7f"/>
+    <rect x="344" y="335" width="115" height="20" rx="10" fill="#0d9fc8"/>
+    <rect x="480" y="335" width="115" height="20" rx="10" fill="#ef2b32"/>
+  </g>
+  <text x="600" y="685" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" font-weight="900" fill="#171d2f">ADICIONE SUA IMAGEM</text>
+  <text x="600" y="743" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#626a76">Substitua este arquivo pelo seu mockup</text>
+  <text x="600" y="822" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#171d2f">IMAGEM ILUSTRATIVA • TROQUE PELO SEU MOCKUP</text>
+</svg>

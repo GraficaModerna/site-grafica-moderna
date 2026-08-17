@@ -1,0 +1,6 @@
+Coloque suas imagens nesta pasta.
+No arquivo public/js/produtos.js, informe caminhos como:
+assets/produtos/nome-da-imagem.webp
+
+Proporção sugerida para os cards: 4:3.
+Exemplos: 1200x900 px, 1000x750 px ou 800x600 px.

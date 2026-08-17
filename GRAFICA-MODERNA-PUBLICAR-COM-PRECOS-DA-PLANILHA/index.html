@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161b2b">
+  <meta name="description" content="Gráfica Moderna em Jaru/RO: impressos, adesivos, comunicação visual, carimbos, crachás e materiais personalizados.">
+  <title>Gráfica Moderna | Impressos e Comunicação Visual</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <div id="demoNotice" class="demo-notice" hidden>
+    <strong>Modo demonstração:</strong> os preços e produtos de exemplo devem ser substituídos pela sua planilha antes da publicação final.
+    <button type="button" data-dismiss-demo aria-label="Fechar aviso">×</button>
+  </div>
+
+  <div class="promo-bar">
+    <div class="container promo-bar__content">
+      <span><strong>IMPRESSÃO, ADESIVOS E COMUNICAÇÃO VISUAL</strong> — peça seu orçamento</span>
+      <a href="#produtos">CONFIRA</a>
+    </div>
+  </div>
+
+  <header class="site-header" id="topo">
+    <div class="container header-main">
+      <button class="icon-button mobile-menu-button" type="button" data-open-mobile-menu aria-label="Abrir menu" aria-controls="mobileMenu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <a class="brand" href="#topo" aria-label="Página inicial da Gráfica Moderna">
+        <img id="siteLogo" src="assets/logo-header.webp" alt="Gráfica Moderna">
+      </a>
+
+      <form class="header-search" role="search" data-search-form>
+        <label class="sr-only" for="searchInput">Pesquisar produtos</label>
+        <input id="searchInput" type="search" autocomplete="off" placeholder="O que você procura?" data-search-input>
+        <button type="submit" aria-label="Pesquisar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <div class="search-suggestions" data-search-suggestions hidden></div>
+      </form>
+
+      <div class="header-actions">
+        <a class="header-contact" data-whatsapp-link href="#" target="_blank" rel="noopener">
+          <span class="header-contact__eyebrow">Atendimento</span>
+          <strong data-phone-display>(69) 99208-5224</strong>
+        </a>
+        <button class="cart-button" type="button" data-open-cart aria-controls="cartDrawer" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.5 7H6.2"/><circle cx="10" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg>
+          <span>Meu pedido</span>
+          <b data-cart-count>0</b>
+        </button>
+      </div>
+    </div>
+
+    <nav class="desktop-nav" aria-label="Navegação principal">
+      <div class="container desktop-nav__inner">
+        <div class="nav-products">
+          <button type="button" class="nav-link nav-products__button" data-toggle-mega aria-expanded="false" aria-controls="megaMenu">
+            Produtos
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 9 5 5 5-5"/></svg>
+          </button>
+          <div id="megaMenu" class="mega-menu" data-mega-menu hidden>
+            <div class="mega-menu__grid" data-mega-menu-content></div>
+          </div>
+        </div>
+        <a class="nav-link" href="#destaques">Destaques</a>
+        <a class="nav-link" href="#como-funciona">Como funciona</a>
+        <a class="nav-link" href="#sobre">Sobre nós</a>
+        <a class="nav-link" href="#contato">Contato</a>
+        <button class="nav-link nav-link--cart" type="button" data-open-cart>
+          Pedido <span data-cart-count>0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <aside id="mobileMenu" class="mobile-menu" data-mobile-menu aria-hidden="true">
+    <div class="mobile-menu__backdrop" data-close-mobile-menu></div>
+    <div class="mobile-menu__panel">
+      <div class="mobile-menu__header">
+        <strong>Menu</strong>
+        <button class="icon-button" type="button" data-close-mobile-menu aria-label="Fechar menu">×</button>
+      </div>
+      <form class="mobile-search" role="search" data-mobile-search-form>
+        <input type="search" placeholder="Pesquisar produtos" data-mobile-search-input>
+        <button type="submit">Buscar</button>
+      </form>
+      <nav aria-label="Menu para celular">
+        <a href="#topo" data-close-mobile-menu>Início</a>
+        <button class="mobile-menu__categories-toggle" type="button" data-toggle-mobile-categories aria-expanded="false">Produtos <span>+</span></button>
+        <div class="mobile-menu__categories" data-mobile-categories hidden></div>
+        <a href="#destaques" data-close-mobile-menu>Destaques</a>
+        <a href="#como-funciona" data-close-mobile-menu>Como funciona</a>
+        <a href="#sobre" data-close-mobile-menu>Sobre nós</a>
+        <a href="#contato" data-close-mobile-menu>Contato</a>
+      </nav>
+      <a class="button button--whatsapp mobile-menu__whatsapp" data-whatsapp-link href="#" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+    </div>
+  </aside>
+
+  <main id="conteudo">
+    <section class="hero" aria-label="Destaques da Gráfica Moderna">
+      <div class="hero__track" data-hero-track></div>
+      <button class="hero__arrow hero__arrow--prev" type="button" data-hero-prev aria-label="Banner anterior">‹</button>
+      <button class="hero__arrow hero__arrow--next" type="button" data-hero-next aria-label="Próximo banner">›</button>
+      <div class="hero__dots" data-hero-dots aria-label="Escolher banner"></div>
+    </section>
+
+    <section class="quick-categories" aria-labelledby="categorias-title">
+      <div class="container">
+        <div class="section-heading section-heading--compact">
+          <div>
+            <span class="eyebrow">Encontre rápido</span>
+            <h2 id="categorias-title">Principais categorias</h2>
+          </div>
+          <a href="#produtos">Ver todos os produtos →</a>
+        </div>
+        <div class="category-cards" data-category-cards></div>
+      </div>
+    </section>
+
+    <section class="products-section" id="produtos" aria-labelledby="produtos-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Catálogo</span>
+            <h2 id="produtos-title">Escolha, configure e envie seu pedido</h2>
+            <p>Selecione as opções do produto, adicione ao carrinho e finalize tudo pelo WhatsApp.</p>
+          </div>
+          <div class="results-summary" aria-live="polite"><strong data-results-count>0</strong> produtos encontrados</div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="category-filters" data-category-filters aria-label="Filtrar por categoria"></div>
+          <label class="sort-control">
+            <span>Ordenar:</span>
+            <select data-sort-select>
+              <option value="destaque">Destaques</option>
+              <option value="nome">Nome A–Z</option>
+              <option value="menor-preco">Menor preço</option>
+              <option value="maior-preco">Maior preço</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="product-grid" data-product-grid></div>
+        <div class="empty-state" data-empty-state hidden>
+          <div class="empty-state__icon">⌕</div>
+          <h3>Nenhum produto encontrado</h3>
+          <p>Tente outro termo ou limpe os filtros.</p>
+          <button type="button" class="button button--secondary" data-clear-filters>Limpar filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights" id="destaques" aria-labelledby="destaques-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Por que escolher a Gráfica Moderna</span>
+            <h2 id="destaques-title">Atendimento prático do orçamento à produção</h2>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-card__number">01</span>
+            <h3>Pedido organizado</h3>
+            <p>O cliente escolhe produto, medidas, quantidade e acabamento antes de chamar no WhatsApp.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-card__number">02</span>
+            <h3>Produção personalizada</h3>
+            <p>Opções para impressos, adesivos, comunicação visual, materiais corporativos e muito mais.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-card__number">03</span>
+            <h3>Atendimento humano</h3>
+            <p>Antes de confirmar, nossa equipe revisa especificações, arte, prazo, disponibilidade e entrega.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works" id="como-funciona" aria-labelledby="como-title">
+      <div class="container how-it-works__grid">
+        <div class="how-it-works__content">
+          <span class="eyebrow">Simples e rápido</span>
+          <h2 id="como-title">Como pedir pelo site</h2>
+          <ol class="steps-list">
+            <li><b>1</b><div><strong>Escolha o produto</strong><span>Use a busca, as categorias ou os destaques.</span></div></li>
+            <li><b>2</b><div><strong>Configure as opções</strong><span>Informe material, tamanho, quantidade, acabamento e arte.</span></div></li>
+            <li><b>3</b><div><strong>Adicione ao pedido</strong><span>Você pode combinar vários produtos no mesmo carrinho.</span></div></li>
+            <li><b>4</b><div><strong>Finalize pelo WhatsApp</strong><span>A mensagem é montada automaticamente para nossa conferência.</span></div></li>
+          </ol>
+          <a class="button button--primary" href="#produtos">Começar meu pedido</a>
+        </div>
+        <div class="order-preview" aria-label="Exemplo de pedido">
+          <div class="order-preview__header">
+            <span></span><span></span><span></span>
+            <strong>Seu pedido</strong>
+          </div>
+          <div class="order-preview__body">
+            <div class="order-preview__item">
+              <div class="order-preview__thumb">CV</div>
+              <div><strong>Cartão de Visita</strong><span>1.000 un • Frente e verso</span></div>
+              <b>✓</b>
+            </div>
+            <div class="order-preview__item">
+              <div class="order-preview__thumb">AD</div>
+              <div><strong>Adesivo personalizado</strong><span>50 × 30 cm • 20 un</span></div>
+              <b>✓</b>
+            </div>
+            <div class="order-preview__message">
+              <span>Mensagem pronta para o WhatsApp</span>
+              <p>Olá, Gráfica Moderna! Gostaria de confirmar este pedido...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="sobre" aria-labelledby="sobre-title">
+      <div class="container about__grid">
+        <div class="about__visual">
+          <div class="about__logo-card"><img src="assets/logo-grafica-moderna.webp" alt="Logo da Gráfica Moderna"></div>
+          <div class="about__badge"><strong>Jaru</strong><span>Rondônia</span></div>
+        </div>
+        <div class="about__content">
+          <span class="eyebrow">Sobre nós</span>
+          <h2 id="sobre-title">Gráfica rápida, offset e comunicação visual</h2>
+          <p>A Gráfica Moderna atende empresas, órgãos, profissionais e clientes particulares com soluções gráficas personalizadas, orçamento orientado e acompanhamento direto pelo WhatsApp.</p>
+          <div class="about__stats">
+            <div><strong>Impressos</strong><span>Cartões, folders, blocos, receituários e materiais corporativos.</span></div>
+            <div><strong>Comunicação visual</strong><span>Adesivos, banners, placas, lonas e projetos sob medida.</span></div>
+          </div>
+          <a class="button button--whatsapp" data-whatsapp-link href="#" target="_blank" rel="noopener">Solicitar atendimento</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato" aria-labelledby="contato-title">
+      <div class="container contact__grid">
+        <div class="contact__content">
+          <span class="eyebrow">Fale conosco</span>
+          <h2 id="contato-title">Conte o que você precisa produzir</h2>
+          <p>Envie as informações abaixo e abriremos o WhatsApp com uma mensagem pronta.</p>
+          <div class="contact-list">
+            <a data-whatsapp-link href="#" target="_blank" rel="noopener"><strong>WhatsApp</strong><span data-phone-display></span></a>
+            <a data-email-link href="#"><strong>E-mail</strong><span data-email-display></span></a>
+            <div><strong>Atendimento</strong><span data-location-display>Jaru/RO</span></div>
+          </div>
+        </div>
+        <form class="contact-form" data-contact-form>
+          <label>Seu nome<input type="text" name="nome" autocomplete="name" required></label>
+          <label>Empresa ou órgão<input type="text" name="empresa" autocomplete="organization"></label>
+          <label>O que você precisa?<textarea name="mensagem" rows="5" required placeholder="Ex.: 1.000 cartões de visita, frente e verso, com laminação..."></textarea></label>
+          <button class="button button--whatsapp" type="submit">Enviar pelo WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <img src="assets/logo-grafica-moderna.webp" alt="Gráfica Moderna">
+        <p>Impressão, materiais gráficos e comunicação visual com atendimento em Jaru/RO.</p>
+      </div>
+      <div>
+        <h2>Atalhos</h2>
+        <a href="#produtos">Produtos</a>
+        <a href="#como-funciona">Como pedir</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div>
+        <h2>Contato</h2>
+        <a data-whatsapp-link href="#" target="_blank" rel="noopener" data-phone-display></a>
+        <a data-email-link href="#" data-email-display></a>
+        <span data-location-display>Jaru/RO</span>
+      </div>
+      <div>
+        <h2>Informações</h2>
+        <span>Orçamentos sujeitos à conferência</span>
+        <span>Prazo confirmado no atendimento</span>
+        <span>Cores podem variar conforme a tela</span>
+      </div>
+    </div>
+    <div class="container site-footer__bottom">
+      <span>© <span data-current-year></span> Gráfica Moderna. Todos os direitos reservados.</span>
+      <a href="#topo">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" data-whatsapp-link href="#" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a12 12 0 0 0-10.4 18L4 29l8.2-1.5A12 12 0 1 0 16 3Zm0 21.8a9.6 9.6 0 0 1-4.9-1.3l-.4-.2-4.1.8.8-4-.3-.4a9.7 9.7 0 1 1 8.9 5.1Zm5.4-7.2c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2l-.9 1.1c-.2.3-.4.3-.7.1a7.8 7.8 0 0 1-2.3-1.4 8.4 8.4 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.2 3.4 5.4 4.7.8.3 1.4.5 1.8.6.8.2 1.5.2 2.1.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.2-.1-.5-.2-.8-.3Z"/></svg>
+  </a>
+
+  <div class="modal" data-product-modal aria-hidden="true">
+    <div class="modal__backdrop" data-close-product-modal></div>
+    <section class="product-modal" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+      <button class="modal__close" type="button" data-close-product-modal aria-label="Fechar">×</button>
+      <div class="product-modal__media">
+        <img data-modal-image src="assets/produtos/placeholder.svg" alt="">
+        <span class="product-modal__category" data-modal-category></span>
+      </div>
+      <div class="product-modal__content">
+        <span class="eyebrow" data-modal-subcategory></span>
+        <h2 id="productModalTitle" data-modal-title></h2>
+        <p data-modal-description></p>
+        <form data-product-form>
+          <div class="config-fields" data-config-fields></div>
+          <div class="quantity-prices" data-quantity-prices></div>
+          <div class="m2-calculator" data-m2-calculator hidden>
+            <div class="field-grid field-grid--3">
+              <label>Largura (cm)<input type="number" name="largura" min="1" step="0.1" value="100"></label>
+              <label>Altura (cm)<input type="number" name="altura" min="1" step="0.1" value="100"></label>
+              <label>Quantidade<input type="number" name="quantidade_m2" min="1" step="1" value="1"></label>
+            </div>
+            <p class="calculation-note" data-m2-note></p>
+          </div>
+          <div class="m2-calculator tier-calculator" data-tier-calculator hidden>
+            <div class="field-grid">
+              <label>Quantidade
+                <input type="number" name="quantidade_faixa" min="1" step="1" value="1">
+              </label>
+            </div>
+            <p class="calculation-note" data-tier-note></p>
+          </div>
+          <div class="field-grid">
+            <label>Arte
+              <select name="arte">
+                <option value="Já tenho a arte pronta">Já tenho a arte pronta</option>
+                <option value="Preciso da criação da arte">Preciso da criação da arte</option>
+                <option value="Preciso ajustar a arte">Preciso ajustar a arte</option>
+              </select>
+            </label>
+            <label>Observação<input type="text" name="observacao" placeholder="Ex.: entrega urgente, cor específica..."></label>
+          </div>
+          <div class="product-modal__purchase">
+            <div class="product-modal__price">
+              <span data-price-label>Valor estimado</span>
+              <strong data-modal-price>Solicitar orçamento</strong>
+              <small data-modal-deadline></small>
+            </div>
+            <button class="button button--primary" type="submit">Adicionar ao pedido</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <aside id="cartDrawer" class="cart-drawer" data-cart-drawer aria-hidden="true">
+    <div class="cart-drawer__backdrop" data-close-cart></div>
+    <section class="cart-drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <header class="cart-drawer__header">
+        <div>
+          <span class="eyebrow">Orçamento</span>
+          <h2 id="cartTitle">Seu pedido</h2>
+        </div>
+        <button class="icon-button" type="button" data-close-cart aria-label="Fechar carrinho">×</button>
+      </header>
+      <div class="cart-drawer__items" data-cart-items></div>
+      <div class="cart-empty" data-cart-empty>
+        <div>🛒</div>
+        <h3>Seu pedido está vazio</h3>
+        <p>Adicione produtos para montar a mensagem do WhatsApp.</p>
+        <button class="button button--secondary" type="button" data-close-cart>Ver produtos</button>
+      </div>
+      <footer class="cart-drawer__footer" data-cart-footer hidden>
+        <div class="cart-total"><span>Total estimado</span><strong data-cart-total>R$ 0,00</strong></div>
+        <p>O valor final, a disponibilidade, a arte e o prazo serão confirmados no atendimento.</p>
+        <div class="checkout-fields">
+          <label>Seu nome<input type="text" data-checkout-name placeholder="Nome do cliente"></label>
+          <label>Empresa/órgão<input type="text" data-checkout-company placeholder="Opcional"></label>
+        </div>
+        <button class="button button--whatsapp button--full" type="button" data-checkout-whatsapp>Finalizar pelo WhatsApp</button>
+        <button class="text-button" type="button" data-clear-cart>Limpar pedido</button>
+      </footer>
+    </section>
+  </aside>
+
+  <div class="toast" data-toast role="status" aria-live="polite" hidden></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/produtos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

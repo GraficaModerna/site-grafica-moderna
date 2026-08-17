@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Depois de registrar o domínio, troque a linha abaixo pelo endereço definitivo.
+# Sitemap: https://www.seudominio.com.br/sitemap.xml
